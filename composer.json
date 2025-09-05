@@ -1,0 +1,33 @@
+{
+    "name": "kdkaushik/keshav-sip-voicemail",
+    "description": "Pure PHP SIP voicemail server with RTP media handling",
+    "type": "library",
+    "keywords": ["sip", "voicemail", "rtp", "voip", "php", "telephony"],
+    "homepage": "https://voipbuilder.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Savita Rani",
+            "email": "kdkaushik@gmail.com",
+            "homepage": "https://voipbuilder.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Keshav\\SipVoicemail\\": "src/"
+        }
+    },
+    "support": {
+        "email": "kdkaushik@gmail.com",
+        "source": "https://github.com/kdkaushik/keshav-sip-voicemail"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0-dev"
+        }
+    }
+}
