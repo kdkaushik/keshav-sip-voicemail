@@ -1,6 +1,6 @@
 # 🎙️ Keshav SIP Voicemail Server
 
-A pure PHP SIP voicemail system that handles SIP calls and RTP media streams without external dependencies.
+A pure PHP SIP voicemail system that handles SIP calls and RTP media streams without external dependencies. This voicemail system can be integratd with any SIP based calling system like Asterisk, OpenSips, 3CX, Grandstream devices, kamailio etc.
 
 ## 🚀 Features
 
